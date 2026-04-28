@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --color-bg: #f4f7fb;
+  --color-surface: rgb(255 255 255 / 72%);
+  --color-surface-strong: rgb(255 255 255 / 56%);
+  --color-text: #334155;
+  --color-text-strong: #0f172a;
+  --color-text-muted: #475569;
+  --color-border: rgb(148 163 184 / 28%);
+  --color-accent: #2563eb;
+  --color-accent-strong: #1d4ed8;
+  --shadow-soft: 0 20px 60px rgb(15 23 42 / 10%);
+  --shadow-elevated: 0 28px 90px rgb(15 23 42 / 12%);
+  --hero-gradient-base: #eaf2ff;
+  --hero-gradient-start: rgb(255 255 255 / 96%);
+  --hero-gradient-mid: rgb(191 219 254 / 82%);
+  --hero-gradient-end: rgb(196 181 253 / 88%);
+  --hero-glow-primary: rgb(56 189 248 / 26%);
+  --hero-glow-secondary: rgb(99 102 241 / 20%);
+  --hero-glow-tertiary: rgb(59 130 246 / 16%);
+  --hero-particle: rgb(37 99 235 / 24%);
+  --hero-particle-soft: rgb(59 130 246 / 14%);
+  --hero-overlay: rgb(244 247 251 / 48%);
+  --project-media-bg: rgb(219 234 254 / 42%);
+}
+
+.dark {
+  --color-bg: #020817;
+  --color-surface: rgb(15 23 42 / 72%);
+  --color-surface-strong: rgb(15 23 42 / 52%);
+  --color-text: #cbd5e1;
+  --color-text-strong: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-border: rgb(148 163 184 / 20%);
+  --color-accent: #38bdf8;
+  --color-accent-strong: #0ea5e9;
+  --shadow-soft: 0 24px 72px rgb(2 6 23 / 40%);
+  --shadow-elevated: 0 28px 90px rgb(2 6 23 / 48%);
+  --hero-gradient-base: #020817;
+  --hero-gradient-start: rgb(2 6 23 / 100%);
+  --hero-gradient-mid: rgb(15 23 42 / 96%);
+  --hero-gradient-end: rgb(30 41 59 / 90%);
+  --hero-glow-primary: rgb(14 165 233 / 20%);
+  --hero-glow-secondary: rgb(129 140 248 / 18%);
+  --hero-glow-tertiary: rgb(56 189 248 / 14%);
+  --hero-particle: rgb(148 163 184 / 22%);
+  --hero-particle-soft: rgb(56 189 248 / 12%);
+  --hero-overlay: rgb(2 6 23 / 56%);
+  --project-media-bg: rgb(15 23 42 / 64%);
+}
+
+html {
+  background-color: var(--color-bg);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+body,
+h1,
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
